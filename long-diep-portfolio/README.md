@@ -1,6 +1,6 @@
 # Long Diep · Partnerships Portfolio
 
-Static website (HTML, CSS, JavaScript, no build step). Deploys to Vercel as is.
+Static website (HTML, CSS, JavaScript, no build step). Deploys to Vercel as is. Version: 2
 
 | File | What it holds |
 |---|---|
